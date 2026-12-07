@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0724-find-pivot-index) |
 | [0860-lemonade-change](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0875-koko-eating-bananas) |
+| [0881-boats-to-save-people](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
 | [1207-unique-number-of-occurrences](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1470-shuffle-the-array](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1470-shuffle-the-array) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [0881-boats-to-save-people](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
 | [1768-merge-strings-alternately](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0860-lemonade-change) |
+| [0881-boats-to-save-people](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
 | [1833-maximum-ice-cream-bars](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
 | [1833-maximum-ice-cream-bars](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 ## Heap (Priority Queue)
 |  |
@@ -318,4 +322,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1833-maximum-ice-cream-bars) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
