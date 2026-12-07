@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1732-find-the-highest-altitude) |
+| [1833-maximum-ice-cream-bars](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Prefix Sum
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0860-lemonade-change) |
+| [1833-maximum-ice-cream-bars](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0455-assign-cookies) |
+| [1833-maximum-ice-cream-bars](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -311,4 +314,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/0258-add-digits) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/Adityakosigi93/DSA-LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
